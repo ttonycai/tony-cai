@@ -21,6 +21,17 @@
           "pdf_url": "/assets/pdf/papers/Statistics_Age_of_AI.pdf"
         }, 
         {
+          "authors": "Auddy, A., Chakraborty, A., and Cai, T.T. (2026).",
+          "title": "Interaction and minimax rates in differentially private vertical federated linear regression.",
+          "venue": "Journal of the Royal Statistical Society, Series B 88, 903-929.",
+          "id": "vertical-federated-linear-regression",
+          "year": "2026",
+          "url": "https://arxiv.org/pdf/2612.06230v1",
+          "topics": ["privacy", "federated learning"],
+          "abstract": "We study vertical federated linear regression in which one server holds the response and a covariate block, while a second server holds complementary covariates for the same individuals. We develop estimators and minimax risk bounds under record-level differential privacy, allowing the servers to have different block dimensions and privacy budgets. The estimators release only the cross-block moments needed for gradient updates, avoiding estimation of the full cross-covariance matrix. We compare non-interactive and two-message interactive protocols that use a fresh sample block in each round. For non-interactive protocols, the upper and lower bounds match up to logarithmic factors at every sample size. For interactive protocols, we give upper bounds valid at every sample size and identify the dimensions, budgets, and sample sizes for which the bounds also match up to logarithmic factors. With balanced dimensions and budgets, interaction reduces the leading dimension dependence from quadratic to linear and can permit consistent estimation where non-interactive protocols cannot. Simulations and an NHANES blood-pressure benchmark illustrate the methods and the effects of unequal privacy budgets.",
+          "pdf_url": "https://arxiv.org/pdf/2612.06230v1"
+        },
+        {
           "authors": "Cai, T. T. & Li, Y. (2026).",
           "title": "Exact asymptotic efficiency under differential privacy.",
           "venue": "Technical Report.",
