@@ -36,7 +36,13 @@ nav: false
   <li><strong>Robert Lee Moore</strong><span>University of Chicago · 1905</span></li>
   <li><strong>John Robert Kline</strong><span>University of Pennsylvania · 1916</span></li>
   <li><strong>Donald Alexander Flanders</strong><span>University of Pennsylvania · 1927</span></li>
-  <li><strong>Jacob Wolfowitz</strong><span>New York University · 1942</span></li>
+  <li>
+    <div class="tc-genealogy-pair">
+      <div><strong>Jacob Wolfowitz</strong><span>New York University · 1942</span></div>
+      <b aria-label="and">&amp;</b>
+      <div><strong>Abraham Wald</strong><span>University of Vienna · 1931</span></div>
+    </div>
+  </li>
   <li><strong>Jack Carl Kiefer</strong><span>Columbia University · 1952</span></li>
   <li><strong>Lawrence D. Brown</strong><span>Cornell University · 1964</span></li>
   <li><strong>T. Tony Cai</strong><span>Cornell University · 1996</span></li>
